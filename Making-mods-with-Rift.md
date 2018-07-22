@@ -20,6 +20,7 @@ buildscript {
         classpath 'org.dimdev:ForgeGradle:2.3-SNAPSHOT'
     }
 }
+```
 
 apply plugin: 'net.minecraftforge.gradle.tweaker-client'
 apply plugin: 'java'
