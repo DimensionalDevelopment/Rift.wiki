@@ -20,7 +20,6 @@ buildscript {
         classpath 'org.dimdev:ForgeGradle:2.3-SNAPSHOT'
     }
 }
-```
 
 apply plugin: 'net.minecraftforge.gradle.tweaker-client'
 apply plugin: 'java'
@@ -63,7 +62,8 @@ Rift mods are simply jar files that contain a `riftmod.json` at the root level. 
   "listeners": [
     "org.dimdev.halflogs.HalfLogs"
   ]
-}```
+}
+```
 
 The purpose of this file is to know which resource domain (in this case `halflogs`) rift should enable for your mod, and to know where the listener classes are.
 
