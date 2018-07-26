@@ -37,7 +37,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'org.dimdev.rift:Rift:1.0.1:dev'
+    implementation 'org.dimdev.rift:1.0.2-5:dev'
 }
 
 minecraft {
