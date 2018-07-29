@@ -22,7 +22,7 @@ If the JSON file doesn't open in a text editor, make sure your operating system 
         "org.dimdev.riftloader.launch.RiftLoaderTweaker"
     ],
     "formatVersion": 1,
-    "libraries": [
+    "+libraries": [
         {
             "name": "org.dimdev.rift:Rift:1.0.1",
             "url": "https://www.dimdev.org/maven/"
