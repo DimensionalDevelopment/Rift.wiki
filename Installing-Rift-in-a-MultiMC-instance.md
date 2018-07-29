@@ -60,3 +60,7 @@ If the JSON file doesn't open in a text editor, make sure your operating system 
     "version": "1.0.1"
 }
 ```
+
+## Acknowledgements
+
+This page is based on the MultiMC5 wiki page [MultiMC and Optifine](https://github.com/MultiMC/MultiMC5/wiki/MultiMC-and-OptiFine).
