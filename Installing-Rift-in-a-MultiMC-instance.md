@@ -6,13 +6,60 @@
 1. Edit the JSON to look like one of the [examples](#examples) below, then save the file.
 1. Launch the instance from MultiMC.
 
-If the example doesn't fit the Rift version exactly, change the version. For example, replace all occurrences of `1.0.2-35` with `1.0.2-33`.
+If the example doesn't fit the Rift version exactly, change the version. For example, replace all occurrences of `1.0.2-33` with `1.0.2-35`.
 
 You can use the version page to check the file for errors—obvious mistakes will show up in the `Version` page as soon as you click the `Refresh` button.
 
 If the JSON file doesn't open in a text editor, make sure your operating system is set up to open `.json` files in one first.
 
 ## Examples
+
+### Rift 1.0.2-33 (Minecraft 1.13)
+
+```json
+{
+    "+tweakers": [
+        "org.dimdev.riftloader.launch.RiftLoaderTweaker"
+    ],
+    "formatVersion": 1,
+    "+libraries": [
+        {
+            "name": "org.dimdev:rift:1.0.2-33",
+            "url": "https://www.dimdev.org/maven/"
+        },
+        {
+            "name": "org.dimdev:mixin:0.7.11-SNAPSHOT",
+            "url": "https://www.dimdev.org/maven/"
+        },
+        {
+            "name": "org.ow2.asm:asm:6.2",
+            "url": "http://repo1.maven.org/maven2/"
+        },
+        {
+            "name": "org.ow2.asm:asm-commons:6.2",
+            "url": "http://repo1.maven.org/maven2/"
+        },
+        {
+            "name": "org.ow2.asm:asm-tree:6.2",
+            "url": "http://repo1.maven.org/maven2/"
+        },
+        {
+            "name": "net.minecraft:launchwrapper:1.12"
+        }
+    ],
+    "mainClass": "net.minecraft.launchwrapper.Launch",
+    "name": "Rift",
+    "releaseTime": "2018-07-18T15:11:46+00:00",
+    "requires": [
+        {
+            "equals": "1.13",
+            "uid": "net.minecraft"
+        }
+    ],
+    "uid": "org.dimdev.rift",
+    "version": "1.0.2-33"
+}
+```
 
 ### Rift 1.0.1 (Minecraft 1.13)
 
@@ -58,53 +105,6 @@ If the JSON file doesn't open in a text editor, make sure your operating system 
     ],
     "uid": "org.dimdev.rift",
     "version": "1.0.1"
-}
-```
-
-### Rift 1.0.2-35 (Minecraft 1.13)
-
-```json
-{
-    "+tweakers": [
-        "org.dimdev.riftloader.launch.RiftLoaderTweaker"
-    ],
-    "formatVersion": 1,
-    "+libraries": [
-        {
-            "name": "org.dimdev:rift:1.0.2-35",
-            "url": "https://www.dimdev.org/maven/"
-        },
-        {
-            "name": "org.dimdev:mixin:0.7.11-SNAPSHOT",
-            "url": "https://www.dimdev.org/maven/"
-        },
-        {
-            "name": "org.ow2.asm:asm:6.2",
-            "url": "http://repo1.maven.org/maven2/"
-        },
-        {
-            "name": "org.ow2.asm:asm-commons:6.2",
-            "url": "http://repo1.maven.org/maven2/"
-        },
-        {
-            "name": "org.ow2.asm:asm-tree:6.2",
-            "url": "http://repo1.maven.org/maven2/"
-        },
-        {
-            "name": "net.minecraft:launchwrapper:1.12"
-        }
-    ],
-    "mainClass": "net.minecraft.launchwrapper.Launch",
-    "name": "Rift",
-    "releaseTime": "2018-07-18T15:11:46+00:00",
-    "requires": [
-        {
-            "equals": "1.13",
-            "uid": "net.minecraft"
-        }
-    ],
-    "uid": "org.dimdev.rift",
-    "version": "1.0.2-35"
 }
 ```
 
