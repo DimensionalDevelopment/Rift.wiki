@@ -95,6 +95,8 @@ Each line in the `access_transformations.at` file is an entry, with one of the f
 
 Visibility is one of `public`, `protected`, `default`, `private`, possibly suffixed with a `-f` (ex. `public-f`) to remove a `final` modifier. An access transformer can never decrease the visibility of a class element, and if several access transformers target the same element, the least restrictive visibility is chosen.
 
+Anything to the right of a `#` sign will be ignored. Blank lines and lines containing only comments are also ignored.
+
 At the moment, `owner`, `name`, and `desc` must be notch names, but implementing compile-time reobfuscation of `at` files such that you can use MCP names is a planned feature.
 
 ## Using Mixin or registering custom class transformers ("coremods")
