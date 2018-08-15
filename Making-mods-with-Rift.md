@@ -79,8 +79,6 @@ Here's an example of a listener class that adds blocks and items: https://github
 
 All resources need to be added to the `resources/assets/modid` and `resources/data/modid` folders, where `modid` is the mod id you specified in your `riftmod.json`. The `assets` folder is for storing client-side only resources such as textures, models, and sounds, while the `data` folder is used for storing shared data such as crafting recipes and structures.
 
-**Important**: Both of these folders contain an empty `.modassetsroot` file such that resource finding works properly (necessary since `Class.getResource` can't be used on a directory). Without this, recipes will not work.
-
 More information about how blockstate definitions, models, and recipes work in 1.13 will be added, but until then, you can look at the vanilla resources in the `minecraftBin.jar` (under "External Dependencies"). Helpful information about 1.13 resource packs can also be found by searching on Google.
 
 ## Access transformers
@@ -99,7 +97,7 @@ Anything to the right of a `#` sign will be ignored. Blank lines and lines conta
 
 At the moment, `owner`, `name`, and `desc` must be notch names, but implementing compile-time reobfuscation of `at` files such that you can use MCP names is a planned feature.
 
-## Using Mixin or registering custom class transformers ("coremods")
+## Using Mixin or registering custom class transformers
 
 Modifying existing game functionality can be done by using the Mixin library. You may also register custom `ClassFileTransformer`s if you prefer. Both of these can be done by creating a listener implementing the `InitializationListener` interface. To avoid possible class loading problems, it is recommended to make this a separate class than your other listener classes.
 
