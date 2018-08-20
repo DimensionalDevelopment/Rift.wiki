@@ -50,6 +50,7 @@ minecraft {
 
 Of course, change `group` and `archivesBaseName` to your own mod's name. You can change the buildscript and add on to it. This is just the minimal build script for building a single obfuscated jar of your mod.
 
+<p name="riftmod.json"></p>
 Rift mods are simply jar files that contain a `riftmod.json` at the root level. You will need to add one to your `src/main/resources` directory:
 
 ```json
