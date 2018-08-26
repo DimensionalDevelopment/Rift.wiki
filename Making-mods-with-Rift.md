@@ -2,7 +2,7 @@ Rift is a very lightweight mod loader designed to provide an easy system to exte
 
 Although the Rift API doesn't support modifying existing functionality of the game (except in some cases such as adding creatures and structures to vanilla biomes, and allowing custom biomes to spawn), it supports, and includes, the Mixin library, which you can use to modify any aspect of the game.
 
-An example mod can be found here ([GitHub](https://github.com/DimensionalDevelopment/HalfLogs), [CurseForge](https://minecraft.curseforge.com/projects/half-logs)). You are encouraged to copy it and change what you need, if you want to quickly get started with Rift.
+An example mod can be found here ([GitHub](https://github.com/DimensionalDevelopment/HalfLogs), [CurseForge](https://minecraft.curseforge.com/projects/half-logs)). You are encouraged to copy it and change what you need, if you want to quickly get started with Rift. Note that the `build.gradle` in HalfLogs may not always be up to date. You should always use the one provided below.
 
 If you need any help with developing Rift mods, feel free to join [the discord server](https://discord.gg/f27hdrM).
 
@@ -24,7 +24,7 @@ buildscript {
 apply plugin: 'net.minecraftforge.gradle.tweaker-client'
 apply plugin: 'java'
 
-group 'org.dimdev.halflogs'
+group 'org.dimdev'
 version '1.0.0'
 archivesBaseName = 'halflogs'
 
