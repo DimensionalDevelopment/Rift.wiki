@@ -1,3 +1,9 @@
+# Easy Method
+
+Go to https://minecraft.curseforge.com/projects/rift and follow the instructions for **Installing in MultiMC**.
+
+# Alternate Method
+
 1. Make a new instance in MultiMC with with the wanted version of Minecraft—in our case, Minecraft 1.13.
 1. Click `Edit Instance`—it should open the `Version` page of the instance.
 1. Click `Add Empty`.
