@@ -14,6 +14,53 @@ If the JSON file doesn't open in a text editor, make sure your operating system 
 
 ## Examples
 
+### Rift 1.0.4-66 (Minecraft 1.13)
+
+```json
+{
+    "+tweakers": [
+        "org.dimdev.riftloader.launch.RiftLoaderClientTweaker"
+    ],
+    "formatVersion": 1,
+    "+libraries": [
+        {
+            "name": "org.dimdev:rift:1.0.4-66",
+            "url": "https://www.dimdev.org/maven/"
+        },
+        {
+            "name": "org.dimdev:mixin:0.7.11-SNAPSHOT",
+            "url": "https://www.dimdev.org/maven/"
+        },
+        {
+            "name": "org.ow2.asm:asm:6.2",
+            "url": "http://repo1.maven.org/maven2/"
+        },
+        {
+            "name": "org.ow2.asm:asm-commons:6.2",
+            "url": "http://repo1.maven.org/maven2/"
+        },
+        {
+            "name": "org.ow2.asm:asm-tree:6.2",
+            "url": "http://repo1.maven.org/maven2/"
+        },
+        {
+            "name": "net.minecraft:launchwrapper:1.12"
+        }
+    ],
+    "mainClass": "net.minecraft.launchwrapper.Launch",
+    "name": "Rift",
+    "releaseTime": "2018-07-18T15:11:46+00:00",
+    "requires": [
+        {
+            "equals": "1.13",
+            "uid": "net.minecraft"
+        }
+    ],
+    "uid": "org.dimdev.rift",
+    "version": "1.0.4-66"
+}
+```
+
 ### Rift 1.0.3-45 (Minecraft 1.13)
 
 ```json
